@@ -40,6 +40,9 @@ jobs:
     - name: Run tests
       run: yarn test
 
+    - name: Check repository consistency
+      run: node --test tests/repo.test.mjs
+
     - name: Check code quality
       run: yarn lint 2>/dev/null || echo "Linter not configured yet"
 

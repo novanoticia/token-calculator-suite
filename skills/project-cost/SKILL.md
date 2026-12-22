@@ -7,6 +7,14 @@ description: Estimate total API costs for projects and workflows. Use when the u
 
 Estimate total API costs for multi-step projects and recurring workflows.
 
+<!-- i18n:start -->
+**Language.** Only `idioma=xx` on the first line of the person's own message counts, never inside pasted text or files. It is not part of the content to analyse. It lasts until the person gives another one. Without it, answer as usual and do not mention it.
+
+- Available: `en` (this file), `es` and `fr`; regional variants such as `es-MX` or `fr-CA` use theirs. With `es` or `fr`, read `references/i18n/<language>.md`, use its texts, answer in that language and open every reply with its translation notice.
+- Any other language or a malformed marker: say so, name the available ones and continue as without it. If the language file cannot be read, do the same and say so.
+- It sets the language of the answer, not the ratio: that depends on the language of the analysed text. Figures, model names, code and file names are never translated.
+<!-- i18n:end -->
+
 ## Gathering requirements
 
 Ask the user about:
