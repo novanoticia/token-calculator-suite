@@ -2,7 +2,7 @@
 
 Versions are those of the plugin (`plugin.json`). The npm workspaces are numbered separately.
 
-## Unreleased
+## 2.1.0 — 2026-12-22
 
 ### Added
 
