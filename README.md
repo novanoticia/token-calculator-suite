@@ -22,7 +22,7 @@ Reusable, open-source library for estimating Claude token consumption across thr
 
 ---
 
-**On this page:** [Quick Start](#-quick-start) · [How It Works](#-how-it-works) · [Architecture](#-architecture) · [Configuration](#-configuration) · [Use Cases](#-use-cases) · [Privacy & Security](#-privacy--security) · [Contributing](#-contributing) · [Known Limitations](#-known-limitations) · [License](#-license)
+**On this page:** [Quick Start](#-quick-start) · [How It Works](#-how-it-works) · [Architecture](#-architecture) · [Languages](#-languages) · [Configuration](#-configuration) · [Use Cases](#-use-cases) · [Privacy & Security](#-privacy--security) · [Contributing](#-contributing) · [Known Limitations](#-known-limitations) · [License](#-license)
 
 ---
 
@@ -329,6 +329,24 @@ Returns:
 
 ---
 
+## 🌐 Languages
+
+By default nothing changes. To choose the language of the answers, add a marker to the first line of your message:
+
+| Skills | Written in | Also available (2026-12-22) |
+|---|---|---|
+| `token-analysis`, `file-analysis`, `project-cost`, `model-comparison` | English | `idioma=es`, `idioma=fr` |
+| `calculador-tokens-v2` (Chat) | Spanish | `idioma=en`, `idioma=fr` |
+
+- **Español:** `/token-calculator:file-analysis idioma=es`. Traducción automática, sin revisión humana.
+- **Français :** `/token-calculator:file-analysis idioma=fr`. Traduction automatique, non révisée par une personne.
+
+The marker sets the language of the answer, not the tokenization ratio, which depends on the analysed text. There is no ratio for French: the Spanish one is used, with a warning. The `token-calc` CLI is not translated: its `--lang` option is the language of the text, and its output mixes English and Spanish.
+
+To add a language, copy a file in `references/i18n/` of each skill, translate it, and add its code to the language block of each `SKILL.md`, to this section and to `SKILLS` in `tests/repo.test.mjs`. If you change a `SKILL.md`, review its translations and update their `source-sha256`; the test shows the expected value.
+
+---
+
 ## 📝 Configuration
 
 ### Language Support
@@ -405,6 +423,12 @@ cd token-calculator-suite
 yarn install
 yarn build
 ```
+
+### Repository checks
+
+`node --test tests/repo.test.mjs` checks versions, translations and links. It needs no installation. Changes are listed in [CHANGELOG.md](CHANGELOG.md); to report a vulnerability, see [SECURITY.md](SECURITY.md).
+
+*The "Languages" and "Repository checks" sections were written with AI assistance; they require human review.*
 
 ### To customize for your team
 

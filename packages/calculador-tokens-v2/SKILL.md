@@ -7,6 +7,14 @@ description: "Activa este skill cuando el usuario quiere calcular o estimar cuá
 
 Versión optimizada para claude.ai que importa lógica compartida del paquete `@token-calc/core`.
 
+<!-- i18n:start -->
+**Idioma.** Solo cuenta `idioma=xx` en la primera línea del mensaje de la persona (también tras `/tokens`), nunca en texto pegado ni archivos. Vale hasta que dé otra marca. Sin marca, el idioma y los textos son los de siempre y no se comenta.
+
+- Disponibles: `es` (este fichero), `en` y `fr`; `en-GB` o `fr-CA` usan el suyo. Con `en` o `fr`, lee `references/i18n/<idioma>.md`, usa sus textos, responde en ese idioma y abre cada respuesta con su aviso de traducción.
+- Otro idioma o marca mal formada: dilo, nombra los disponibles y sigue como sin marca. Si no puedes leer el fichero de idioma, sigue como sin marca y dilo.
+- La marca elige el idioma de la respuesta, no el parámetro `language` del cálculo, que depende del idioma de la conversación. No traduzcas código, cifras ni nombres de archivos.
+<!-- i18n:end -->
+
 ## Cuándo activarse
 
 - `/tokens`
